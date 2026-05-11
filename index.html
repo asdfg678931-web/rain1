@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>로봇소프트웨어과 포트폴리오 - Robot S/W Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header id="header">
+        <div class="header-container">
+            <div class="logo">
+                <div class="logo-icon">S/W</div>
+                <div class="logo-text">
+                    <span class="rainbow">ROBOT</span>
+                    <span class="robotics">PORTFOLIO</span>
+                </div>
+            </div>
+            
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#about">학과소개</a></li>
+                    <li><a href="#portfolio1">프로젝트1</a></li>
+                    <li><a href="#portfolio2">프로젝트2</a></li>
+                    <li><a href="#portfolio3">프로젝트3</a></li>
+                    <li><a href="#news">소식/성과</a></li>
+                    <li><a href="#board">게시판</a></li>
+                </ul>
+            </nav>
+            
+            <!-- Mobile Menu Toggle -->
+            <div class="mobile-menu-btn" style="display: none; cursor: pointer; font-size: 1.5rem;">
+                <i class="fas fa-bars"></i>
+            </div>
+
+            
+            <div class="util-nav">
+                <div class="dropdown">
+                    <span>FAMILY SITE <i class="fas fa-chevron-down text-xs"></i></span>
+                </div>
+                <div class="dropdown lang">
+                    <span>KR <i class="fas fa-chevron-down text-xs"></i></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-bg" style="background-image: url('C:/Users/김민혁/.gemini/antigravity/brain/678c38d8-4fd1-4137-becf-8d609ffb8a7b/hero_robot_1778491923087.png');"></div>
+        <div class="hero-overlay"></div>
+        
+        <div class="hero-content container">
+            <h2 class="hero-subtitle-en slide-up">Innovating Robot Software</h2>
+            <h3 class="hero-subtitle-ko slide-up delay-1">미래 기술을 선도하는</h3>
+            <h1 class="hero-title slide-up delay-2">로봇소프트웨어과 포트폴리오</h1>
+            <a href="#portfolio1" class="view-more slide-up delay-3">프로젝트 보기 <i class="fas fa-chevron-right"></i></a>
+        </div>
+        
+        <div class="hero-bottom container">
+            <div class="carousel-indicators">
+                <div class="indicator active"></div>
+                <div class="indicator"></div>
+                <div class="indicator"></div>
+                <div class="indicator"></div>
+                <div class="indicator play-pause"><i class="fas fa-pause"></i></div>
+            </div>
+            
+            <div class="scroll-indicator">
+                Scroll <i class="fas fa-arrow-down"></i>
+            </div>
+            
+            <div class="news-ticker">
+                <strong>NEWS <i class="fas fa-chevron-right"></i></strong>
+                <span>와이파워원, 레인보우로보틱스·PHA 자율주행이동로봇 무선 충전 시...</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Collaborative Robot -->
+    <section id="portfolio1" class="split-section fade-in-section">
+        <div class="split-content left-content">
+            <div class="section-headers">
+                <h4>자율주행 협동로봇 제어</h4>
+                <p class="section-desc">ROS2 기반의 안전하고 정밀한 매니퓰레이터 제어 시스템</p>
+            </div>
+            
+            <div class="product-info">
+                <h2 class="product-title">COBOT PROJ.</h2>
+                <p class="product-desc">비전 AI와 연동하여 동적 장애물을 회피하고<br>실시간으로 작업 경로를 생성하는 스마트 로봇 팔 제어 알고리즘을 개발했습니다.</p>
+                <a href="#portfolio2" class="view-more">NEXT PROJECT <i class="fas fa-chevron-right"></i></a>
+            </div>
+        </div>
+        <div class="split-image right-image">
+            <div class="img-wrapper" style="background-image: url('C:/Users/김민혁/.gemini/antigravity/brain/678c38d8-4fd1-4137-becf-8d609ffb8a7b/cobot_arm_1778491938872.png');" role="img" aria-label="산업용 협동로봇의 관절 제어 시뮬레이션"></div>
+        </div>
+    </section>
+
+    <!-- Section: Quadruped Robot -->
+    <section id="portfolio2" class="split-section reverse fade-in-section">
+        <div class="split-content left-content">
+            <div class="section-headers">
+                <h4>사족보행 로봇 비전 인식</h4>
+                <p class="section-desc">불규칙한 지형 탐색을 위한 3D 라이다 매핑 및 SLAM</p>
+            </div>
+            
+            <div class="product-info">
+                <h2 class="product-title">QUAD-VISION</h2>
+                <p class="product-desc">순수 자체 개발 알고리즘을 적용한 사족보행 로봇으로<br>딥러닝 기반 객체 인식 및 지형 분석을 통해 험지에서도 안정적인 주행을 구현했습니다.</p>
+                <a href="#portfolio3" class="view-more">NEXT PROJECT <i class="fas fa-chevron-right"></i></a>
+            </div>
+        </div>
+        <div class="split-image right-image">
+            <div class="img-wrapper" style="background-image: url('C:/Users/김민혁/.gemini/antigravity/brain/678c38d8-4fd1-4137-becf-8d609ffb8a7b/quadruped_isolated_1778491952323.png'); background-size: contain; background-color: #111;" role="img" aria-label="사족보행 로봇의 장애물 인식 및 주행 모습"></div>
+        </div>
+    </section>
+
+    <!-- Section: Bipedal Robot -->
+    <section id="portfolio3" class="split-section left-image-layout fade-in-section">
+        <div class="split-image left-image">
+            <div class="img-wrapper" style="background-image: url('C:/Users/김민혁/.gemini/antigravity/brain/678c38d8-4fd1-4137-becf-8d609ffb8a7b/humanoid_robot_1778491969549.png'); background-size: contain; background-color: #111;" role="img" aria-label="이족보행 휴머노이드 로봇의 동역학 제어 모델"></div>
+        </div>
+        <div class="split-content right-content">
+            <div class="section-headers">
+                <h4>휴머노이드 모션 플래닝</h4>
+                <p class="section-desc">강화학습을 이용한 이족보행 로봇의 보행 균형 제어</p>
+            </div>
+            
+            <div class="product-info">
+                <h2 class="product-title">HUMANOID-AI</h2>
+                <p class="product-desc">자연스러운 이족보행을 위한 실시간 모션 생성 및<br>외란 극복 능력을 갖춘 강화학습 에이전트를 설계했습니다.</p>
+                <a href="#news" class="view-more">학과 소식 보기 <i class="fas fa-chevron-down"></i></a>
+            </div>
+        </div>
+    </section>
+    </section>
+
+    <!-- News Section -->
+    <section id="news" class="news-section container fade-in-section">
+        <div class="news-header">
+            <h1 class="news-title">소식 및 성과</h1>
+            <a href="#" class="view-more-text">전체보기 <i class="fas fa-chevron-right"></i></a>
+        </div>
+        
+        <div class="news-grid">
+            <!-- News Card 1 -->
+            <div class="news-card">
+                <div class="news-img" style="background-image: url('C:/Users/김민혁/.gemini/antigravity/brain/678c38d8-4fd1-4137-becf-8d609ffb8a7b/news_1_1778491986653.png');" role="img" aria-label="경진대회 수상 사진"></div>
+                <div class="news-content">
+                    <div class="news-meta">
+                        <span class="news-category">학과소식</span>
+                        <span class="news-date">2026-05-10</span>
+                    </div>
+                    <h3 class="news-headline">2026 전국 로봇 경진대회 '자율주행 부문' 대상 수상 (로봇소프트웨어과)</h3>
+                </div>
+            </div>
+
+            <!-- News Card 2 -->
+            <div class="news-card">
+                <div class="news-img" style="background-image: url('C:/Users/김민혁/.gemini/antigravity/brain/678c38d8-4fd1-4137-becf-8d609ffb8a7b/news_2_1778492001256.png');" role="img" aria-label="산학협력 로봇 개발 사진"></div>
+                <div class="news-content">
+                    <div class="news-meta">
+                        <span class="news-category">프로젝트</span>
+                        <span class="news-date">2026-04-15</span>
+                    </div>
+                    <h3 class="news-headline">로봇소프트웨어과 산학협력 프로젝트: 공장 자동화용 AI 로봇암 시연 성공</h3>
+                </div>
+            </div>
+
+            <!-- News Card 3 -->
+            <div class="news-card">
+                <div class="news-img" style="background-image: url('C:/Users/김민혁/.gemini/antigravity/brain/678c38d8-4fd1-4137-becf-8d609ffb8a7b/news_1_1778491986653.png');" role="img" aria-label="연구실 세미나 진행 사진"></div>
+                <div class="news-content">
+                    <div class="news-meta">
+                        <span class="news-category">학술발표</span>
+                        <span class="news-date">2026-03-22</span>
+                    </div>
+                    <h3 class="news-headline">강화학습 기반 휴머노이드 보행 논문, 국제 로봇 학회(IROS 2026) 채택</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Board Section -->
+    <section id="board" class="board-section container fade-in-section" style="padding-top: 100px; padding-bottom: 100px;">
+        <div class="section-headers" style="margin-bottom: 30px;">
+            <h4>커뮤니티 (로봇소프트웨어과 게시판)</h4>
+            <p class="section-desc">자유롭게 의견을 나누고 프로젝트를 공유하세요.</p>
+        </div>
+        
+        <div class="board-container">
+            <div class="board-header">
+                <span class="post-count">총 <span id="post-count">0</span>건의 게시물이 있습니다.</span>
+                <button id="btn-write" class="btn-primary">글쓰기</button>
+            </div>
+            
+            <table class="board-table">
+                <thead>
+                    <tr>
+                        <th width="10%">번호</th>
+                        <th width="50%">제목</th>
+                        <th width="15%">작성자</th>
+                        <th width="15%">작성일</th>
+                        <th width="10%">관리</th>
+                    </tr>
+                </thead>
+                <tbody id="board-list">
+                    <tr><td colspan="5" class="empty-message">게시물을 불러오는 중입니다...</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Write Modal -->
+    <div id="write-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>새 글 작성</h3>
+                <span class="close-modal" id="close-write">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="form-group">
+                    <label>제목</label>
+                    <input type="text" id="post-title" placeholder="제목을 입력하세요">
+                </div>
+                <div class="form-group flex-group">
+                    <div>
+                        <label>작성자</label>
+                        <input type="text" id="post-author" placeholder="이름 또는 닉네임">
+                    </div>
+                    <div>
+                        <label>비밀번호</label>
+                        <input type="password" id="post-password" placeholder="삭제 시 필요한 비밀번호">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>내용</label>
+                    <textarea id="post-content" rows="6" placeholder="내용을 입력하세요"></textarea>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button id="btn-submit-post" class="btn-primary">등록하기</button>
+                <button id="btn-cancel-write" class="btn-secondary">취소</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Delete Modal -->
+    <div id="delete-modal" class="modal">
+        <div class="modal-content modal-sm">
+            <div class="modal-header">
+                <h3>게시글 삭제</h3>
+                <span class="close-modal" id="close-delete">&times;</span>
+            </div>
+            <div class="modal-body">
+                <p style="margin-bottom: 15px; color: var(--text-secondary); font-size: 0.9rem;">글 작성 시 입력한 비밀번호를 입력해주세요.</p>
+                <div class="form-group">
+                    <input type="password" id="delete-password" placeholder="비밀번호">
+                    <input type="hidden" id="delete-post-id">
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button id="btn-confirm-delete" class="btn-danger">삭제하기</button>
+                <button id="btn-cancel-delete" class="btn-secondary">취소</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer placeholder to allow scrolling past news -->
+    <footer style="height: 100px; background-color: #111; border-top: 1px solid #333;"></footer>
+
+    <!-- Firebase Compat SDK -->
+    <script src="https://www.gstatic.com/firebasejs/10.8.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.8.1/firebase-firestore-compat.js"></script>
+    
+    <script src="script.js"></script>
+    <script src="board.js"></script>
+</body>
+</html>
